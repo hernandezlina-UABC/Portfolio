@@ -1,0 +1,224 @@
+.projects-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0B3A70;
+    text-align: center;
+    margin-bottom: 1.75rem;
+}
+
+.projects-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.75rem;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(11, 58, 112, 0.14);
+}
+
+.project-card a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding-bottom: 1.25rem;
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom: 1rem;
+}
+
+.project-card p:nth-of-type(1) {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #212529;
+    margin: 0 1.25rem 0.5rem;
+}
+
+.project-card p:nth-of-type(2) {
+    font-size: 0.95rem;
+    color: #555555;
+    line-height: 1.5;
+    margin: 0 1.25rem 0.75rem;
+    flex-grow: 1;
+}
+
+.project-card p:nth-of-type(3) {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #1E73E8;
+    background-color: #eef4fd;
+    padding: 0.2rem 0.65rem;
+    border-radius: 6px;
+    margin: 0 1.25rem 1rem;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0 1.25rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #f1f3f5;
+}
+
+.text-label {
+    background-color: #0B3A70;
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.3rem 0.7rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* ================= ABOUT ME PAGE ================= */
+.about-section {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.about-card {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 14px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.about-image-col {
+    flex: 0 0 260px;
+    display: flex;
+    justify-content: center;
+}
+
+.about-photo {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #0B3A70;
+    box-shadow: 0 6px 16px rgba(11, 58, 112, 0.16);
+}
+
+.about-text-col {
+    flex: 1;
+}
+
+.about-name {
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: #0B3A70;
+    margin-bottom: 0.25rem;
+}
+
+.about-role {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1E73E8;
+    margin-bottom: 1.25rem;
+}
+
+.about-bio {
+    font-size: 0.98rem;
+    color: #444444;
+    line-height: 1.65;
+    margin-bottom: 1rem;
+}
+
+.about-subtitle {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #212529;
+    margin: 1.25rem 0 0.75rem;
+}
+
+.about-skills .skills-container {
+    margin: 0;
+    padding-top: 0;
+    border-top: none;
+}
+
+.about-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.btn-primary-custom {
+    background-color: #0B3A70;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.6rem 1.25rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: #1E73E8;
+    color: #ffffff;
+}
+
+.btn-outline-custom {
+    background-color: transparent;
+    color: #0B3A70;
+    border: 2px solid #0B3A70;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.55rem 1.2rem;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-custom:hover {
+    background-color: #0B3A70;
+    color: #ffffff;
+}
+
+/* Stack cleanly on tablets and phones */
+@media (max-width: 768px) {
+    .about-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.75rem;
+    }
+
+    .about-image-col {
+        flex: none;
+    }
+
+    .about-photo {
+        width: 190px;
+        height: 190px;
+    }
+
+    .about-skills .skills-container,
+    .about-actions {
+        justify-content: center;
+    }
+}

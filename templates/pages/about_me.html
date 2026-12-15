@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}About Me{% endblock title %}
+
+{% block content %}
+<section class="about-section">
+    <div class="about-card">
+        <div class="about-image-col">
+            <img src="{% static 'img/profile.png' %}" alt="Lina Hernandez" class="about-photo">
+        </div>
+
+        <div class="about-text-col">
+            <h1 class="about-name">Lina Hernandez</h1>
+            <p class="about-role">Software Development Student | Secure &amp; Responsible AI Enthusiast</p>
+
+            <p class="about-bio">
+                Hi, I'm <strong>Lina Hernandez</strong>, a Software Development student passionate about building clean,
+                scalable web applications and <strong>secure, responsible AI systems</strong>. I am currently pursuing
+                my B.S. in Software Development at <strong>UABC</strong> while completing the Full Stack Development
+                Immersive program at <strong>San Diego Global Knowledge University (SDGKU)</strong>.
+            </p>
+
+            <p class="about-bio">
+                My work bridges full-stack web development with the <strong>Salesforce ecosystem</strong>—where I earned
+                the 2026 Agentblazer Innovator badge and co-built <em>HealthCo</em>, an Agentforce healthcare assistant
+                using Data Cloud, RAG, Flow Builder automation, and OTP security validation. Whether I'm applying
+                Agile/Scrum workflows or optimizing data structures, I approach every build with one core philosophy:
+                <strong>organization &gt; intelligence</strong>.
+            </p>
+
+            <div class="about-skills">
+                <h2 class="about-subtitle">Core Stack &amp; Focus</h2>
+                <div class="skills-container">
+                    <span class="text-label">Python &amp; Django</span>
+                    <span class="text-label">Java (OOP &amp; Data Structures)</span>
+                    <span class="text-label">HTML5 / CSS3 / Bootstrap</span>
+                    <span class="text-label">JavaScript</span>
+                    <span class="text-label">Salesforce &amp; Agentforce</span>
+                    <span class="text-label">Agile &amp; Scrum</span>
+                    <span class="text-label">Responsible AI</span>
+                </div>
+            </div>
+
+            <div class="about-actions">
+                <a href="{% url 'projects' %}" class="btn-primary-custom">View My Projects</a>
+                <a href="https://www.salesforce.com/trailblazer/linahernandez" target="_blank" rel="noopener noreferrer" class="btn-outline-custom">Salesforce Trailblazer</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock content %}
