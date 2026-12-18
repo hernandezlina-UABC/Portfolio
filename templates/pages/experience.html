@@ -1,8 +1,149 @@
 {% extends "base.html" %}
-{% block title %} Experience {% endblock title %}
 {% load static %}
 
+{% block title %}Experience{% endblock title %}
 
-{% block content %} 
-<h1>Experience</h1>
+{% block content %}
+<section class="experience-section container">
+    <h1 class="projects-title">Experience</h1>
+
+    <!-- ================= EDUCATION ================= -->
+    <div class="mb-5">
+        <h2 class="exp-section-title">Education</h2>
+
+        <div class="row g-4">
+            <!-- UABC Card -->
+            <div class="col-md-6">
+                <div class="exp-card exp-card-primary h-100">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="exp-date mb-0">Sep 2025 – Sep 2028</span>
+                        <span class="exp-badge-type">Degree</span>
+                    </div>
+                    <h3 class="exp-title">B.S. in Software Development</h3>
+                    <p class="exp-org">Universidad Autónoma de Baja California (UABC)</p>
+                    <p class="exp-desc">
+                        Core computer science foundation in software engineering, databases, algorithms, and emerging tech.
+                    </p>
+
+                    <div class="skills-container mb-3">
+                        <span class="text-label">OOP</span>
+                        <span class="text-label">Data Structures</span>
+                        <span class="text-label">Databases</span>
+                        <span class="text-label">Agile</span>
+                    </div>
+
+                    <button class="btn-course-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#uabcCourses">
+                        View Key Courses ▾
+                    </button>
+                    <div class="collapse mt-3" id="uabcCourses">
+                        <div class="course-chips">
+                            <span>Programming Fundamentals</span>
+                            <span>Object-Oriented Programming</span>
+                            <span>Data Structures &amp; Algorithms</span>
+                            <span>Databases &amp; Advanced DB</span>
+                            <span>Software Analysis &amp; Design</span>
+                            <span>Requirements Engineering</span>
+                            <span>Desktop App Development</span>
+                            <span>Agile Frameworks</span>
+                            <span>Emerging Technologies</span>
+                            <span>Discrete Math &amp; Statistics</span>
+                            <span>Innovation Management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SDGKU Card -->
+            <div class="col-md-6">
+                <div class="exp-card exp-card-accent h-100">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="exp-date mb-0">Jun 2026 – Jan 2027</span>
+                        <span class="exp-badge-type">Immersive</span>
+                    </div>
+                    <h3 class="exp-title">Full Stack Development Immersive</h3>
+                    <p class="exp-org">San Diego Global Knowledge University (SDGKU)</p>
+                    <p class="exp-desc">
+                        Hands-on web development program focused on responsive frontend, REST APIs, Django, and Agile workflows.
+                    </p>
+
+                    <div class="skills-container mb-3">
+                        <span class="text-label">HTML &amp; CSS</span>
+                        <span class="text-label">React</span>
+                        <span class="text-label">Python &amp; Flask</span>
+                        <span class="text-label">Django</span>
+                    </div>
+
+                    <button class="btn-course-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#sdgkuCourses">
+                        View Key Courses ▾
+                    </button>
+                    <div class="collapse mt-3" id="sdgkuCourses">
+                        <div class="course-chips">
+                            <span>HTML5 &amp; CSS3</span>
+                            <span>JavaScript &amp; jQuery</span>
+                            <span>React &amp; State Management</span>
+                            <span>Python &amp; Flask APIs</span>
+                            <span>Django &amp; DRF</span>
+                            <span>UX &amp; Responsive Design</span>
+                            <span>Algorithms &amp; Data Structures</span>
+                            <span>Scrum &amp; Project Management</span>
+                            <span>Test-Driven Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= CERTIFICATIONS (3 MINI CARDS) ================= -->
+    <div class="mb-5">
+        <h2 class="exp-section-title">Certifications</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="exp-card cert-card h-100">
+                    <span class="exp-date">May 2026</span>
+                    <h3 class="exp-title">Java OOP &amp; Data Structures</h3>
+                    <p class="exp-org">UC San Diego</p>
+                    <p class="exp-desc mb-0">5-course specialization covering Java OOP, graphs, and algorithm performance.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="exp-card cert-card h-100">
+                    <span class="exp-date">2026</span>
+                    <h3 class="exp-title">Agentblazer Innovator</h3>
+                    <p class="exp-org">Salesforce Trailhead</p>
+                    <p class="exp-desc mb-0">Hands-on training building business-ready AI agents with Salesforce Agentforce.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="exp-card cert-card h-100">
+                    <span class="exp-date">Jul 2026</span>
+                    <h3 class="exp-title">AI Preparatory Course</h3>
+                    <p class="exp-org">TecNM · 100% Score</p>
+                    <p class="exp-desc mb-0">Completed the national Artificial Intelligence foundational program with a perfect score.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= WORK EXPERIENCE ================= -->
+    <div>
+        <h2 class="exp-section-title">Work Experience</h2>
+
+        <div class="exp-card work-open-card text-center">
+            <span class="exp-date">Open to Opportunities</span>
+            <h3 class="exp-title mt-2">Ready for My First Internship or Junior Role</h3>
+            <p class="exp-desc mx-auto work-open-text">
+                No formal tech job yet—currently gaining hands-on experience through full-stack Django builds,
+                Salesforce Agentforce projects, and team competitions.
+            </p>
+            <div class="d-flex justify-content-center flex-wrap gap-2">
+                <a href="{% url 'projects' %}" class="btn-outline-custom">See My Projects</a>
+                <a href="{% url 'contact' %}" class="btn-primary-custom">Contact Me</a>
+            </div>
+        </div>
+    </div>
+</section>
 {% endblock content %}
